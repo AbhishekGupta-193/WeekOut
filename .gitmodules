@@ -1,0 +1,6 @@
+[submodule "WeekOut-Frontend"]
+	path = WeekOut-Frontend
+	url = https://github.com/AbhishekGupta-193/WeekOut-Frontend.git
+[submodule "WeekOut-Backend"]
+	path = WeekOut-Backend
+	url = https://github.com/AbhishekGupta-193/WeekOut-Backend.git
